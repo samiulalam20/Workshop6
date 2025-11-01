@@ -1,0 +1,28 @@
+{
+    "dataset_path": "./data/datasets/default_dataset.jsonl",
+    "max_number_chars_response" : 400,
+    "embedding_model_id": 0,
+    "batch_size": 32,
+    "embedding_batch_size": 64,
+    "num_pairs_per_epoch": 20000,
+    "num_pairs_per_eval": 1000,
+    "inference_model": {
+        "num_blocks": 2,
+        "feature_size": 128,
+        "norm_layer": "BatchNorm1d",
+        "num_heads": 2,
+        "activation": "relu",
+        "optimizer": {
+            "name": "Adam",
+            "params": {
+                "lr": 0.001
+            }
+        },
+        "with_add_dense_class": false
+    },
+    "training": {
+        "max_epochs": 10,
+        "early_stop_patience": 2,
+        "log_every_n_steps": 100
+    }
+}
